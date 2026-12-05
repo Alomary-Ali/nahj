@@ -46,7 +46,7 @@ The product is organized around two complementary tracks:
 
 A unified search experience is intended to connect these tracks while keeping their underlying data and responsibilities distinct.
 
-> **Product focus:** Academy provides NAHJ's learning foundation. Discovery extends the experience to external learning resources and opportunities, with connected search bringing both tracks into one coherent knowledge journey.
+> **Product vision:** NAHJ combines a centrally managed Academy with a complementary Discovery track for external learning resources and opportunities. A connected search experience is designed to link both while preserving their distinct roles.
 
 ## Current Academy capabilities
 
