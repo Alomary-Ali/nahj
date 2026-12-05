@@ -214,6 +214,3 @@ Contributions should preserve the product architecture, the distinct responsibil
 
 Please do not report security vulnerabilities in public issues. Use GitHub's private vulnerability reporting for this repository when available, or contact the repository owner privately.
 
-## License
-
-The Composer metadata currently declares `MIT`, but this repository does not contain a root-level `LICENSE` file. The metadata badge has therefore been omitted. Add and review the actual license file before presenting the project as formally distributed under MIT.
