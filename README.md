@@ -31,7 +31,6 @@
   <img src="https://img.shields.io/badge/Vue.js-3-4FC08D?logo=vuedotjs&logoColor=white" alt="Vue 3">
   <img src="https://img.shields.io/badge/Inertia.js-2-9553E9?logo=inertia&logoColor=white" alt="Inertia 2">
   <img src="https://img.shields.io/badge/TypeScript-5.6-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/License-MIT-64748b" alt="MIT License">
 </p>
 
 ---
@@ -217,4 +216,4 @@ Please do not report security vulnerabilities in public issues. Use GitHub's pri
 
 ## License
 
-The project currently declares the MIT license in its Composer metadata. A repository-level license file should be kept in sync before treating the project as formally distributed under that license.
+The Composer metadata currently declares `MIT`, but this repository does not contain a root-level `LICENSE` file. The metadata badge has therefore been omitted. Add and review the actual license file before presenting the project as formally distributed under MIT.
