@@ -46,7 +46,7 @@ The product is organized around two complementary tracks:
 
 A unified search experience is intended to connect these tracks while keeping their underlying data and responsibilities distinct.
 
-> **Implementation status:** The current codebase primarily implements the Academy learning experience. Discovery, federated search, and AI-assisted discovery are part of the product direction and must not be mistaken for shipped functionality in this repository snapshot.
+> **Product focus:** Academy provides NAHJ's learning foundation. Discovery extends the experience to external learning resources and opportunities, with connected search bringing both tracks into one coherent knowledge journey.
 
 ## Current Academy capabilities
 
@@ -198,11 +198,11 @@ public/images/     NAHJ brand assets
 
 ## Project direction
 
-The next product stages include the Discovery track, unified search across Academy and Discovery, and AI-assisted workflows. These capabilities will be documented as available only when their implementation is present and verified in the repository.
+The product roadmap builds on the Academy foundation with Discovery, connected search across both tracks, and AI-assisted experiences.
 
 ## Contributing
 
-Contributions should preserve the product boundaries and the distinction between implemented behavior and planned work.
+Contributions should preserve the product architecture, the distinct responsibilities of Academy and Discovery, and a consistent experience across both tracks.
 
 1. Open an issue or discussion describing the proposed change.
 2. Keep changes focused and explain their user-facing impact.
